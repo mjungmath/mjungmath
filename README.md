@@ -3,7 +3,7 @@
 ## About me
 
 My name is Michael and I am a graduate student in mathematics.
-I will soon finish my PhD in mathematics in algebraic and geometric topology.
+I will soon finish my PhD in mathematics in the area of algebraic and geometric topology.
 I enjoy playing around with mathematical models that have applications to physics.
 
 - 🔭 I’m currently contributing to **Sage**.
